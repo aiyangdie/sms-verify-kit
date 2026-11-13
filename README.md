@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/covers/04-sms-verify-kit.jpg" alt="sms-verify-kit 项目封面" width="100%"></p>
+
 # SmsVerifyKit
 
 **开源短信验证码工具包** — 让个人开发者 5 分钟接入手机号登录 / 注册 / 绑手机。
