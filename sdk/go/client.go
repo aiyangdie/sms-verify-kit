@@ -162,7 +162,8 @@ func (c *Client) Verify(phone, code string) Result {
 	}
 	pass := false
 	if m, ok := resp["Model"].(map[string]interface{}); ok {
-		pass, _ = m["VerifyResult"].(string) == "PASS"
+		result, valid := m["VerifyResult"].(string)
+		pass = valid && result == "PASS"
 	}
 	if resp["Code"] == "OK" && pass {
 		return Result{OK: true, Message: "验证成功", Pass: true}
